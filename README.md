@@ -12,7 +12,7 @@
   - TypeScript (beginner)
   - SQL 
 
-# Currently working on... 💦
+# Currently working on... 👨‍💻
 - Mechanistic interpretability
 - AI Safety 
 - Knowledge Distillation. 
