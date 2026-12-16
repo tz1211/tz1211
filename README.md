@@ -5,12 +5,10 @@
 - 🔬 Researcher @ ML Foundations Group, Harvard School of Engineering and Applied Sciences 
 - 🔬 Researcher @ AI4LIFE Lab, Harvard School of Engineering and Applied Sciences 
 - 📊 Former research assistant @ LSE Data Science Institute 
-- 💼 Former data science intern @ The Tecsa Group 
 
 # Currently working on... 👨‍💻
-- Mechanistic interpretability
+- Interpretability
 - AI Safety 
-- Knowledge Distillation. 
 - Surviving Harvard... 🤓
 
 # What's next? 💨 
